@@ -1,0 +1,7 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup><TargetFramework>net472</TargetFramework><AssemblyName>RcgHooks</AssemblyName></PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Microsoft.NETFramework.ReferenceAssemblies.net472" Version="1.0.3" PrivateAssets="all" />
+    <Reference Include="$(Managed)\Rewired_Core.dll;$(Managed)\Unity.TextMeshPro.dll;$(Managed)\UnityEngine.dll;$(Managed)\UnityEngine.CoreModule.dll;$(Managed)\UnityEngine.AndroidJNIModule.dll;$(Managed)\UnityEngine.UI.dll;$(Managed)\UnityEngine.UIModule.dll" Private="false" />
+  </ItemGroup>
+</Project>

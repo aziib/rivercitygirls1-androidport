@@ -1,0 +1,10 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup><TargetFramework>net472</TargetFramework><AssemblyName>RcgAndroid</AssemblyName></PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Microsoft.NETFramework.ReferenceAssemblies.net472" Version="1.0.3" PrivateAssets="all" />
+    <ProjectReference Include="..\Hooks\RcgHooks.csproj" />
+    <!-- The companion's own sources, unmodified, so PC fixes carry over. -->
+    <Compile Include="$(Companion)\*.cs" LinkBase="Companion" />
+    <Reference Include="$(Managed)\Assembly-CSharp.dll;$(Managed)\Assembly-CSharp-firstpass.dll;$(Managed)\Rewired_Core.dll;$(Managed)\UnityEngine.dll;$(Managed)\UnityEngine.AIModule.dll;$(Managed)\UnityEngine.AudioModule.dll;$(Managed)\UnityEngine.CoreModule.dll;$(Managed)\UnityEngine.InputLegacyModule.dll;$(Managed)\UnityEngine.IMGUIModule.dll;$(Managed)\UnityEngine.PhysicsModule.dll;$(Managed)\UnityEngine.TextRenderingModule.dll;$(Managed)\UnityEngine.UIModule.dll;$(Managed)\UnityEngine.UI.dll" Private="false" />
+  </ItemGroup>
+</Project>

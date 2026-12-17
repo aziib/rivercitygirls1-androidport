@@ -1,0 +1,12 @@
+<Project>
+  <PropertyGroup>
+    <GameDir Condition="'$(GameDir)' == ''">E:\Games\RiverCityGirls</GameDir>
+    <Managed>$(GameDir)\RiverCityGirls_Data\Managed</Managed>
+    <Companion>$(MSBuildThisFileDirectory)..\..\RCGCompanion</Companion>
+    <Cecil>$(MSBuildThisFileDirectory)..\..\RCG1-TRAINER\BepInEx\core\Mono.Cecil.dll</Cecil>
+    <LangVersion>latest</LangVersion>
+    <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+    <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+    <NoWarn>CS0649;CS0169;CS0414;CS1701;CS1702;MSB3277</NoWarn>
+  </PropertyGroup>
+</Project>

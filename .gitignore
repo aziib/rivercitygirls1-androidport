@@ -1,0 +1,13 @@
+build/
+.gradle/
+local.properties
+*.apk
+obb/
+release/
+runtime/
+**/bin/
+**/obj/
+*.user
+*.suo
+.vs/
+.idea/
